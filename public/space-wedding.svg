@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Spaceship wedding voyage</title>
+  <desc id="desc">A romantic spaceship crossing a star field toward a glowing planet.</desc>
+  <defs>
+    <radialGradient id="space" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#26365f"/>
+      <stop offset="48%" stop-color="#121a36"/>
+      <stop offset="100%" stop-color="#060713"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="36%" cy="32%" r="64%">
+      <stop offset="0%" stop-color="#fff4c2"/>
+      <stop offset="45%" stop-color="#ff9fb9"/>
+      <stop offset="100%" stop-color="#7b5cff"/>
+    </radialGradient>
+    <linearGradient id="ship" x1="290" x2="820" y1="450" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="0.52" stop-color="#dce9ff"/>
+      <stop offset="1" stop-color="#a8c8ff"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="190" x2="340" y1="450" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff8fb8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#79e4ff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#space)"/>
+  <g opacity=".9">
+    <circle cx="118" cy="122" r="2" fill="#fff"/>
+    <circle cx="188" cy="318" r="2.5" fill="#ffd166"/>
+    <circle cx="302" cy="102" r="1.8" fill="#fff"/>
+    <circle cx="438" cy="222" r="2" fill="#79e4ff"/>
+    <circle cx="992" cy="132" r="2.2" fill="#fff"/>
+    <circle cx="1060" cy="332" r="2.5" fill="#ffd166"/>
+    <circle cx="968" cy="712" r="2" fill="#fff"/>
+    <circle cx="722" cy="766" r="1.8" fill="#79e4ff"/>
+    <circle cx="552" cy="84" r="1.7" fill="#fff"/>
+    <circle cx="92" cy="710" r="2.2" fill="#fff"/>
+    <circle cx="836" cy="236" r="1.8" fill="#ffd166"/>
+    <circle cx="1116" cy="602" r="2.4" fill="#fff"/>
+  </g>
+  <path d="M-80 740 C 200 620, 460 650, 720 520 S 1080 250, 1280 320" fill="none" stroke="#79e4ff" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="930" cy="455" r="210" fill="url(#planet)" opacity=".92" filter="url(#glow)"/>
+  <ellipse cx="930" cy="455" rx="315" ry="72" fill="none" stroke="#ffd166" stroke-opacity=".56" stroke-width="10" transform="rotate(-12 930 455)"/>
+  <ellipse cx="930" cy="455" rx="350" ry="82" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="4" transform="rotate(-12 930 455)"/>
+  <g transform="translate(30 8)">
+    <path d="M190 448 C245 414, 282 405, 335 410 C298 430, 293 470, 335 492 C282 496, 244 486, 190 448Z" fill="url(#flame)" opacity=".92" filter="url(#glow)"/>
+    <path d="M320 450 C438 324, 657 330, 824 450 C657 570, 438 576, 320 450Z" fill="url(#ship)"/>
+    <path d="M596 346 C638 382, 670 413, 705 450 C670 487, 638 518, 596 554 C642 548, 737 522, 824 450 C737 378, 642 352, 596 346Z" fill="#ff8fb8" opacity=".9"/>
+    <circle cx="520" cy="450" r="82" fill="#17213d"/>
+    <circle cx="520" cy="450" r="64" fill="#79e4ff" opacity=".72"/>
+    <path d="M480 462 C500 430, 540 430, 560 462 C535 446, 505 446, 480 462Z" fill="#fff4c2"/>
+    <path d="M430 360 L324 286 L384 405Z" fill="#ffd166"/>
+    <path d="M430 540 L324 614 L384 495Z" fill="#ffd166"/>
+    <path d="M770 450 C815 432, 858 433, 902 450 C858 467, 815 468, 770 450Z" fill="#f8fbff"/>
+    <path d="M322 450 L250 424 L250 476Z" fill="#a8c8ff"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M250 210 C345 160, 420 164, 512 218" stroke="#ff8fb8" stroke-opacity=".42" stroke-width="8"/>
+    <path d="M254 212 C326 240, 412 244, 512 218" stroke="#ffd166" stroke-opacity=".32" stroke-width="5"/>
+  </g>
+</svg>
